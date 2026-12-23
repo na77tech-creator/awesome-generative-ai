@@ -126,6 +126,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 
 ### Developer tools
 
+- [AI K-Stock Data (aikstockdata)](https://aikstockdata.com/en) - Public JSON/CSV feeds and a 12-tool remote MCP server (`https://mcp.aikstockdata.com/mcp`) exposing 2,773 South Korean listed stocks (KOSPI, KOSDAQ, KONEX) with FSC closing prices and DART regulatory filings, keyless and without signup. #opensource
 - [Vectara](https://www.vectara.com/) - A Generative AI product platform for developers.
 - [Gdańsk AI](https://github.com/jmaczan/gdansk-ai) - Full stack AI voice chatbot (STT, LLM, TTS) with integrations to Auth0, OpenAI, Google Cloud and Stripe. #opensource
 - [ZZZ Code AI](https://zzzcode.ai) - AI-powered free website to get any programming question answered or code generated.
